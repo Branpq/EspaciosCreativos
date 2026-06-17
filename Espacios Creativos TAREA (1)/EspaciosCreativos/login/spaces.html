@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Espacios Disponibles</title>
+
+    <link rel="stylesheet" href="stylecrud.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>Espacios Registrados</h1>
+
+        <p>
+            Consulta y búsqueda de espacios
+        </p>
+
+    </div>
+
+
+
+
+
+    <div class="form-box">
+
+        <div class="input-group">
+
+            <label>Buscar por ID</label>
+
+            <input
+                    type="number"
+                    id="buscarId"
+                    placeholder="Ingrese el ID"
+            >
+
+        </div>
+
+
+
+        <div class="input-group">
+
+            <label>Buscar por Nombre</label>
+
+            <input
+                    type="text"
+                    id="buscarNombre"
+                    placeholder="Ingrese el nombre"
+            >
+
+        </div>
+
+
+
+
+
+        <div class="input-group">
+
+            <label>Buscar por Ubicación</label>
+
+            <input
+                    type="text"
+                    id="buscarLocation"
+                    placeholder="Ingrese la ubicación"
+            >
+
+        </div>
+
+
+
+
+
+        <button onclick="buscarEspacios()">
+
+            Buscar
+
+        </button>
+
+
+
+        <button onclick="cargarEspacios()">
+
+            Mostrar Todos
+
+        </button>
+
+        <button class="back-btn" onclick="history.back()">
+        Regresar
+        </button>
+
+    </div>
+
+
+
+
+
+
+    <div class="table-box">
+
+        <h2>Lista de Espacios</h2>
+
+        <table>
+
+            <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Ubicación</th>
+                <th>Precio</th>
+
+            </tr>
+
+            </thead>
+
+
+
+            <tbody id="tablaEspacios">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="spaces.js"></script>
+
+</body>
+
+</html> 

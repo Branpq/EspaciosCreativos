@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Usuarios</title>
+
+    <link rel="stylesheet" href="stylecrud.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>Gestión de Usuarios</h1>
+        <p>Crear nuevos usuarios del sistema</p>
+
+    </div>
+
+
+    <div class="form-box">
+
+        <form id="userForm">
+
+            <div class="input-group">
+
+                <label>ID</label>
+
+                <input
+                        type="number"
+                        id="id"
+                        placeholder="Ingrese el ID"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Nombre</label>
+
+                <input
+                        type="text"
+                        id="name"
+                        placeholder="Ingrese el nombre"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Correo Electrónico</label>
+
+                <input
+                        type="email"
+                        id="email"
+                        placeholder="usuario@espacioscreativos.com"
+                >
+
+            </div>
+
+
+            <div class="input-group" id="passwordGroup">
+
+                <label>Contraseña</label>
+
+                <input
+                        type="password"
+                        id="password"
+                        placeholder="********"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Rol</label>
+
+                <select id="type">
+
+                    <option value="">
+                        Seleccione una opción
+                    </option>
+
+                    <option value="ADMIN">
+                        Administrador
+                    </option>
+
+                    <option value="CLIENT">
+                        Cliente
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <button type="submit">
+                Crear Usuario
+            </button>
+
+        </form>
+
+        <p id="mensaje"></p>
+
+    </div>
+
+
+
+    <div class="table-box">
+
+        <h2>Usuarios Registrados</h2>
+
+        <table>
+
+            <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Correo</th>
+                <th>Acciones</th>
+
+            </tr>
+
+            </thead>
+
+
+            <tbody id="tablaUsuarios">
+
+            </tbody>
+        
+
+        </table>
+
+        <button class="back-btn" onclick="history.back()">
+        Regresar
+        </button>
+
+    </div>
+
+</div>
+
+<script src="crud.js"></script>
+
+</body>
+
+</html>

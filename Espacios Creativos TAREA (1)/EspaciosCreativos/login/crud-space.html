@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Espacios</title>
+
+    <link rel="stylesheet" href="stylecrud.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>Gestión de Espacios</h1>
+        <p>Crear nuevos espacios del sistema</p>
+
+    </div>
+
+
+    <div class="form-box">
+
+        <form id="spaceForm">
+
+            <div class="input-group">
+
+                <label>ID</label>
+
+                <input
+                        type="number"
+                        id="id"
+                        placeholder="Ingrese el ID"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Nombre</label>
+
+                <input
+                        type="text"
+                        id="name"
+                        placeholder="Ingrese el nombre"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Ubicación</label>
+
+                <input
+                        type="text"
+                        id="location"
+                        placeholder="Ingrese la ubicación"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Tipo</label>
+
+                <select id="type">
+
+                    <option value="">
+                        Seleccione una opción
+                    </option>
+
+                    <option value="AULA">
+                        Aula
+                    </option>
+
+                    <option value="LABORATORIO">
+                        Laboratorio
+                    </option>
+
+                    <option value="OFICINA">
+                        Oficina
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Precio</label>
+
+                <input
+                        type="number"
+                        id="price"
+                        placeholder="Ingrese el precio"
+                >
+
+            </div>
+
+
+            <button type="submit">
+                Crear Espacio
+            </button>
+
+            <button class="back-btn" onclick="history.back()">
+            Regresar
+            </button>
+
+        </form>
+
+        <p id="mensaje"></p>
+
+    </div>
+
+
+
+    <div class="table-box">
+
+        <h2>Espacios Registrados</h2>
+
+        <table>
+
+            <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Ubicación</th>
+                <th>Precio</th>
+                <th>Acciones</th>
+
+            </tr>
+
+            </thead>
+
+
+            <tbody id="tablaEspacios">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="crud-space.js"></script>
+
+</body>
+
+</html>
